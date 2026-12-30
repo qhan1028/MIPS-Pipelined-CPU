@@ -1,0 +1,12 @@
+# Simulation outputs
+src/cpu
+*.vvp
+*.vcd
+output.txt
+Fibonacci_output.txt
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
